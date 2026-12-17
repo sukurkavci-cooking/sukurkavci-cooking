@@ -1,3 +1,5 @@
+<img src="./banner.jpg" alt="Banner" width="100%" />
+
 ## Hi there 👋
 
 <!--
